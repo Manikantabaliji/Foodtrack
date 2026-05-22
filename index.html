@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FoodTruth Privacy Policy</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:800px;margin:0 auto;padding:32px 20px;color:#1a1a1a;line-height:1.6}
+  h1{color:#1C5132;border-bottom:3px solid #2A7D4F;padding-bottom:12px}
+  h2{color:#2A7D4F;margin-top:32px}
+  h3{color:#1C5132}
+  table{width:100%;border-collapse:collapse;margin:16px 0}
+  td,th{border:1px solid #ddd;padding:10px 14px;text-align:left}
+  th{background:#EAF5EE;font-weight:700}
+  tr:nth-child(even){background:#f9f9f9}
+  code{background:#f0f0f0;padding:2px 6px;border-radius:4px;font-size:13px}
+  pre{background:#f5f5f5;padding:16px;border-radius:8px;overflow-x:auto;border-left:4px solid #2A7D4F}
+  hr{border:none;border-top:1px solid #ddd;margin:24px 0}
+  a{color:#2A7D4F}
+  li{margin:4px 0}
+  .header-badge{display:inline-block;background:#EAF5EE;color:#2A7D4F;padding:4px 12px;border-radius:100px;font-size:13px;font-weight:600;margin-bottom:24px}
+</style>
+</head>
+<body>
+<div class="header-badge">🥦 FoodTruth</div>
+<h1>Privacy Policy — FoodTruth</h1>
+<br>
+<p><strong>Last updated: May 2026</strong></p>
+<br>
+<p>FoodTruth ("we", "our", or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect your information when you use the FoodTruth mobile application ("App").</p>
+<br>
+<hr>
+<br>
+<h2>1. Information We Collect</h2>
+<br>
+<h3>1.1 Account Information</h3>
+<p>When you create an account, we collect:</p>
+<li><strong>Email address</strong> — used for authentication and account recovery</li>
+<li><strong>Password</strong> — stored securely by Firebase Authentication (we never see your raw password)</li>
+<br>
+<h3>1.2 Health & Body Information</h3>
+<p>You voluntarily provide:</p>
+<li>Name, age, gender</li>
+<li>Weight and height</li>
+<li>Health goal (lose / maintain / gain weight)</li>
+<li>Health conditions (e.g. diabetes, hypertension, thyroid) — entered as free text</li>
+<br>
+<p>This information is used solely to personalise your food scores and AI diet advice.</p>
+<br>
+<h3>1.3 Food & Nutrition Data</h3>
+<li><strong>Food photos</strong> you capture or upload for analysis</li>
+<li><strong>Meal logs</strong> — food name, brand, calories, macros, health score, date and time</li>
+<li>This data is stored on your device and synced to your private cloud account</li>
+<br>
+<h3>1.4 Voice Data</h3>
+<p>If you use the voice input feature in Foodie AI Chat:</p>
+<li>Voice audio is processed locally by your device's built-in speech recognition</li>
+<li>We do not record, store, or transmit your voice audio to our servers</li>
+<br>
+<h3>1.5 Usage Data</h3>
+<p>We do not collect analytics, crash reports, or usage statistics beyond what Firebase Authentication logs for security purposes.</p>
+<br>
+<hr>
+<br>
+<h2>2. How We Use Your Information</h2>
+<br>
+<table>
+<tr><td>Data</td><td>Purpose</td></tr>
+<tr><td>Email</td><td>Account creation, sign-in, password reset</td></tr>
+<tr><td>Health profile</td><td>Personalise daily calorie goals, food scores, AI advice</td></tr>
+<tr><td>Food photos</td><td>Sent to Google Gemini AI for nutritional analysis (not stored by us)</td></tr>
+<tr><td>Meal logs</td><td>Display your history, analytics, calorie tracking</td></tr>
+<tr><td>Voice input</td><td>Convert speech to text for Foodie AI Chat (processed on-device)</td></tr>
+</table>
+<br>
+<p>We <strong>do not</strong> use your data for advertising, marketing, or sell it to third parties.</p>
+<br>
+<hr>
+<br>
+<h2>3. Data Storage & Security</h2>
+<br>
+<h3>On Your Device</h3>
+<p>All meal logs and your health profile are stored locally on your device using the app's private storage. This data remains on your device even without an internet connection.</p>
+<br>
+<h3>Cloud Storage (Firebase Firestore)</h3>
+<p>Your meal history and health profile are synced to Google Firebase Firestore under your unique user ID. Only you can access your data — our Firestore security rules enforce strict user-level access control.</p>
+<br>
+<h3>Food Photos</h3>
+<p>Food images are:</p>
+<p>1. Compressed to reduce size before processing</p>
+<p>2. Sent to Google's Gemini API for analysis</p>
+<p>3. <strong>Not stored</strong> on our servers or in your cloud account — only the analysis result is saved</p>
+<br>
+<h3>Security Measures</h3>
+<li>All data transmitted over HTTPS (TLS)</li>
+<li>Firebase Authentication handles credential security</li>
+<li>Firebase ID tokens expire and auto-refresh</li>
+<li>No cleartext traffic permitted</li>
+<br>
+<hr>
+<br>
+<h2>4. Third-Party Services</h2>
+<br>
+<p>FoodTruth uses the following third-party services:</p>
+<br>
+<table>
+<tr><td>Service</td><td>Provider</td><td>Purpose</td><td>Privacy Policy</td></tr>
+<tr><td>Firebase Authentication</td><td>Google LLC</td><td>User sign-in and account management</td><td>https://firebase.google.com/support/privacy</td></tr>
+<tr><td>Firebase Firestore</td><td>Google LLC</td><td>Cloud data storage</td><td>https://firebase.google.com/support/privacy</td></tr>
+<tr><td>Gemini API</td><td>Google DeepMind</td><td>AI food analysis and diet chat</td><td>https://ai.google.dev/gemini-api/terms</td></tr>
+<tr><td>Android Speech Recognition</td><td>Google LLC</td><td>Voice input (on-device)</td><td>https://policies.google.com/privacy</td></tr>
+<tr><td>Android Text-to-Speech</td><td>Device manufacturer</td><td>Read aloud feature (on-device)</td><td>Device manufacturer policy</td></tr>
+</table>
+<br>
+<p>These services have their own privacy policies. We recommend reviewing them.</p>
+<br>
+<hr>
+<br>
+<h2>5. Data Retention</h2>
+<br>
+<li><strong>Account data</strong>: retained until you delete your account</li>
+<li><strong>Meal logs</strong>: retained until you clear data within the app or delete your account</li>
+<li><strong>Health profile</strong>: retained until you delete your account or clear it in settings</li>
+<li><strong>Food photos</strong>: not retained — deleted immediately after AI analysis</li>
+<br>
+<hr>
+<br>
+<h2>6. Your Rights</h2>
+<br>
+<p>You have the right to:</p>
+<br>
+<li><strong>Access</strong> your data — all your data is visible within the app</li>
+<li><strong>Edit</strong> your data — update your health profile in Profile settings anytime</li>
+<li><strong>Delete</strong> your data — use "Clear All Data" in Profile settings to delete all meal logs</li>
+<li><strong>Delete your account</strong> — contact us to permanently delete your account and all associated data</li>
+<li><strong>Data portability</strong> — your meal data is stored in standard JSON format within the app</li>
+<br>
+<hr>
+<br>
+<h2>7. Children's Privacy</h2>
+<br>
+<p>FoodTruth is not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it.</p>
+<br>
+<hr>
+<br>
+<h2>8. Health Disclaimer</h2>
+<br>
+<p>FoodTruth provides nutritional information and AI-generated dietary suggestions for informational purposes only. This app is <strong>not a substitute for professional medical advice</strong>, diagnosis, or treatment. Always consult a qualified healthcare provider before making significant changes to your diet, especially if you have a medical condition.</p>
+<br>
+<hr>
+<br>
+<h2>9. Changes to This Policy</h2>
+<br>
+<p>We may update this Privacy Policy from time to time. We will notify you of significant changes by updating the "Last updated" date at the top of this policy. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
+<br>
+<hr>
+<br>
+<h2>10. Contact Us</h2>
+<br>
+<p>If you have any questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us at:</p>
+<br>
+<p><strong>Email</strong>: privacy@foodtruth.app</p>
+<p><strong>App</strong>: FoodTruth — AI Food Tracker</p>
+<br>
+<hr>
+<br>
+<p>*This privacy policy applies to the FoodTruth Android application.*</p>
+<br>
+</body>
+</html>
